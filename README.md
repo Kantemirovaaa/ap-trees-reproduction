@@ -1,5 +1,12 @@
 # Forest through the Trees: Reproduction of AP-Trees
 
+## Portfolio overview
+
+Academic team project in empirical asset pricing: portfolio construction, regularization, out-of-sample evaluation and bootstrap inference. Elizaveta Kantemirova is one of four credited team members; individual responsibilities are not separated in this repository.
+
+**Review first:** [notebook](AP_Trees_reproduction.ipynb), then the results and limitations below. The file at `slides/presentation.pdf` is currently a one-byte placeholder, not a usable presentation.
+
+
 **Research Seminar: Data Analysis in Finance, HSE University**
 
 **Paper:** Bryzgalova, S., Pelger, M., & Zhu, J. (2025). Forest through the Trees: Building Cross-Sections of Stock Returns. *The Journal of Finance*, 80(5), 2447--2506.
@@ -91,7 +98,7 @@ Run all cells in order. The first run downloads the data automatically (~1 GB fr
 │   ├── bootstrap.png
 │   └── overfitting.png
 ├── slides/
-│   └── presentation.pdf          # Slide deck
+│   └── presentation.pdf          # Placeholder; not a usable slide deck
 └── data/                         # Created on first run (NOT in the repo)
     ├── Data.zip                  #   Auto-downloaded from Dropbox (~1 GB)
     ├── authors/                  #   Extracted author files
